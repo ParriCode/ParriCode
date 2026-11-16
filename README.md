@@ -2,22 +2,21 @@
 
 <img src="assets/parxiom-circuit.svg" alt="Parxiom — fondo de circuito electrónico / electronic circuit background" width="720">
 
-### 
-```bash
-$ whoami
-```
+<p><code>$ whoami</code><br><strong>Parri</strong></p>
 
-##  Parri
+<p><strong>Parxiom = Parri + Axiom</strong></p>
 
-**Parxiom = Parri + Axiom**
+<p>
+🇪🇸 Del griego <em>axíōma</em>, «axioma».<br>
+Comprometido con la <strong>libertad digital</strong> y el <strong>software de calidad</strong>.
+</p>
 
-🇪🇸 Del griego *axíōma*, «axioma».<br>
--> Comprometido con la **libertad digital** y el **software de calidad**.<br>
+<p>
+🇬🇧 From the Greek <em>axíōma</em>, “axiom”.<br>
+Committed to <strong>digital freedom</strong> and <strong>quality software</strong>.
+</p>
 
-🇬🇧 From the Greek *axíōma*, “axiom”.
--> Committed to **digital freedom** and **quality software**.
-
-[theparri@protonmail.com](mailto:theparri@protonmail.com)
+<p><a href="mailto:theparri@protonmail.com">theparri@protonmail.com</a></p>
 
 </div>
 
