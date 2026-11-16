@@ -22,26 +22,36 @@ Committed to <strong>digital freedom</strong> and <strong>quality software</stro
 
 ---
 
-### 👷 Mi caja de herramientas / My toolkit
+<div align="center">
 
-**Lenguajes / Languages**
+<h3>👷 Mi caja de herramientas / My toolkit</h3>
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=181717)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
+<p><strong>Lenguajes / Languages</strong></p>
 
-**Web**
+<p>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+<img src="https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=181717" alt="JavaScript">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge" alt="Java">
+</p>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<p><strong>Web</strong></p>
 
-**Sistemas y servidores / Systems & servers**
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+</p>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=181717)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
-![Servidores / Servers](https://img.shields.io/badge/Servidores_/_Servers-334155?style=for-the-badge)
+<p><strong>Sistemas y servidores / Systems &amp; servers</strong></p>
+
+<p>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=181717" alt="Linux">
+<img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash">
+<img src="https://img.shields.io/badge/Servidores_/_Servers-334155?style=for-the-badge" alt="Servidores / Servers">
+</p>
+
+</div>
 
 ---
 
