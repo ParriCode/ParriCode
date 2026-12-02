@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/parxiom-banner.svg" alt="Parxiom — logotipo sobre fondo de circuito electrónico / logo on an electronic circuit background" width="720">
+<img src="assets/parxiom_3.svg" alt="ParXiom — logotipo blanco y amarillo sobre fondo negro / white and yellow logo on a black background" width="720">
 
 <p><code>$ whoami</code><br><strong>Parri</strong></p>
 
